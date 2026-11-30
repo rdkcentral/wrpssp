@@ -10,8 +10,8 @@ import (
 	"io"
 	"strings"
 
+	wrpssp "github.com/rdkcentral/wrpssp/v2"
 	"github.com/xmidt-org/wrp-go/v5"
-	wrpssp "github.com/xmidt-org/wrpssp/v2"
 )
 
 func Example() {

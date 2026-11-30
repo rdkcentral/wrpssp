@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrpssp/v2
+module github.com/rdkcentral/wrpssp/v2
 
 go 1.26.5
 
