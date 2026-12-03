@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	wrpssp "github.com/rdkcentral/wrpssp/v2"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 func TestEnd2End(t *testing.T) {

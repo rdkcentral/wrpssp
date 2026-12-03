@@ -6,8 +6,8 @@ package wrpssp
 import (
 	"testing"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 func TestIs(t *testing.T) {

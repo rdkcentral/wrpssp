@@ -9,7 +9,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // Assembler is a struct that reads from a stream of WRP messages and assembles

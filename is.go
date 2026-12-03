@@ -3,7 +3,7 @@
 
 package wrpssp
 
-import "github.com/xmidt-org/wrp-go/v5"
+import "github.com/rdkcentral/wrp-go/v5"
 
 // Is determines if the given message is a Simple Streaming Protocol message.
 // If wrp.NoStandardValidation() is passed as a validator, then the message is

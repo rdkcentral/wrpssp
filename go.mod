@@ -3,8 +3,8 @@ module github.com/rdkcentral/wrpssp/v2
 go 1.26.5
 
 require (
+	github.com/rdkcentral/wrp-go/v5 v5.4.9
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/wrp-go/v5 v5.4.7
 )
 
 require (
